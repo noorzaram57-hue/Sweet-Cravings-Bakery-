@@ -362,11 +362,21 @@ footer {
     .about-story {
         flex-direction: row;
         align-items: center;
-        gap: 10px;
+        gap: 12px;
+        padding: 15px;
     }
 
     .about-story .story-text{
-        width: 50%;
+        width: 55%;
+    }
+
+    .story-text h2{
+        font-size: 20px;
+        margin-bottom: 8px;
+    }
+
+    .story-text p{
+        font-size: 12px;
     }
 
     .about-story img {
