@@ -1,0 +1,399 @@
+/* basic settings */
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: Arial, sans-serif;
+    background-color: #F5EBDD;
+    color: #4B3025;
+    line-height: 1.6;
+}
+
+h1{
+    font-style: italic;
+}
+
+/* header and navigation */
+header{
+    background-color: #8B5E3c;
+    color: white;
+    padding: 20px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header h2{
+    font-size: 26px;
+}
+
+nav a{
+    color: white;
+    text-decoration: none;
+    margin: 0 10px;
+    font-size: 16px;
+}
+
+/* page headings*/
+
+.page-heading{
+    text-align: center;
+    padding: 35px 15px;
+    background-color: #D8BFA5;
+}
+
+.page-heading h1{
+    font-size: 35px;
+    color: #4B3025;
+}
+
+.page-heading p{
+    font-size: 17px;
+}
+
+/* home page */
+
+.home-hero{
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 40px;
+    gap: 30px;
+    background-color: #F5EBDD;
+}
+
+.welcome-content{
+    width: 50%;
+    text-align: center;
+}
+
+.welcome-content h1{
+    font-size: 40px;
+    color: #8B5E3C;
+    margin-bottom: 15px;
+}
+
+.welcome-content p{
+    font-size: 20px;
+    color: #4B3025;
+}
+
+.welcome-image{
+    width: 50%;
+}
+
+.welcome-image img{
+    width: 100%;
+    height: 500px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+/* home page categories */
+
+.categories-section {
+    padding: 40px 20px;
+    text-align: center;
+}
+
+.categories-section h2 {
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+
+.categories-section p {
+    margin-bottom: 25px;
+}
+
+.categories {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.category-card {
+    background-color: white;
+    padding: 15px;
+    text-align: center;
+    border-radius: 10px;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.15);
+}
+
+.category-card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.category-card h3 {
+    margin-top: 10px;
+    color: #8B5E3C;
+}
+
+/* 5. Menu Page */
+
+.menu-section {
+    padding: 35px 20px;
+}
+
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+}
+
+.product-card {
+    background-color: white;
+    padding: 15px;
+    text-align: center;
+    border-radius: 10px;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.15);
+}
+
+.product-card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.product-card h3 {
+    color: #8B5E3C;
+    margin-top: 10px;
+}
+
+.product-card p {
+    font-weight: bold;
+    margin-top: 5px;
+}
+
+
+/* 6. Specialties Page */
+
+.specialties-section {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    padding: 40px 20px;
+}
+
+.specialty-card {
+    background-color: white;
+    padding: 15px;
+    text-align: center;
+    border-radius: 10px;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.15);
+}
+
+.specialty-card img {
+    width: 100%;
+    height: 320px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.specialty-card h3 {
+    color: #8B5E3C;
+    margin-top: 10px;
+}
+
+.special-message {
+    text-align: center;
+    padding: 20px;
+    font-size: 20px;
+    color: #8B5E3C;
+}
+
+
+/* 7. About Us Page */
+
+/* About Us Section */
+
+.about-hero {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 40px;
+    gap: 30px;
+    background-color: #F5EBDD;
+}
+
+.about-hero .about-story {
+    width: 50%;
+    text-align: center;
+}
+
+.about-hero .about-story h1 {
+    font-size: 40px;
+    color: #8B5E3C;
+    margin-bottom: 15px;
+}
+
+.about-hero .about-story p {
+    font-size: 18px;
+    color: #4B3025;
+}
+
+.about-image {
+    width: 50%;
+}
+
+.about-image img {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+
+/* Our Story Section */
+
+section.about-story {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 40px;
+    gap: 30px;
+    background-color: #F5EBDD;
+}
+
+.story-text {
+    width: 50%;
+}
+
+.story-text h2 {
+    font-size: 35px;
+    color: #8B5E3C;
+    margin-bottom: 15px;
+}
+
+.story-text p {
+    font-size: 18px;
+    color: #4B3025;
+}
+
+section.about-story > img {
+    width: 50%;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+
+/* Our Values Section */
+
+.our-values {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    padding: 40px;
+    background-color: #F5EBDD;
+}
+
+.value-card {
+    background-color: white;
+    padding: 25px;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* 8. Contact Us Page */
+
+.contact-section {
+    background-color: #F5EBDD;
+    padding: 40px 20px;
+}
+
+.contact-info {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.contact-card {
+    background-color: white;
+    padding: 25px;
+    text-align: center;
+    border-radius: 10px;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.15);
+}
+
+.contact-card h3 {
+    color: #8B5E3C;
+    margin-bottom: 8px;
+}
+
+
+/* 9. Footer */
+
+footer {
+    background-color: #4B3025;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+
+/* 10. Responsive Design */
+
+@media (max-width: 900px) {
+
+    .product-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .categories {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+@media (max-width: 768px) {
+
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 5px;
+    }
+
+    .about-story {
+        flex-direction: column;
+    }
+
+    .about-story img {
+        width: 100%;
+    }
+
+}
+
+@media (max-width: 480px) {
+
+    .categories,
+    .product-grid,
+    .specialties-section,
+    .our-values,
+    .contact-info {
+        grid-template-columns: 1fr;
+    }
+
+    .welcome-content h1 {
+        font-size: 30px;
+    }
+
+    .page-heading h1 {
+        font-size: 28px;
+    }
+
+}
