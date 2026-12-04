@@ -248,15 +248,15 @@ nav a{
 
 section.about-story {
     display: flex;
-    justify-content: space-between;
+    justify-content: center;
     align-items: center;
     padding: 40px;
-    gap: 30px;
     background-color: #F5EBDD;
 }
 
 .story-text {
-    width: 50%;
+    width: 100%;
+    text-align: center;
 }
 
 .story-text h2 {
@@ -360,14 +360,14 @@ footer {
     }
 
     .about-story {
-        flex-direction: row;
-        align-items: center;
-        gap: 12px;
+        justify-content: center;
         padding: 15px;
     }
 
     .about-story .story-text{
-        width: 55%;
+        width: 100%;
+        text-align: center;
+
     }
 
     .story-text h2{
@@ -379,12 +379,7 @@ footer {
         font-size: 18px;
     }
 
-    .about-story img {
-        width: 50%;
-        height: 180px;
-        object-fit: cover;
-    }
-
+    
 }
 
 @media (max-width: 480px) {
