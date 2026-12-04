@@ -360,11 +360,19 @@ footer {
     }
 
     .about-story {
-        flex-direction: column;
+        flex-direction: row;
+        align-items: center;
+        gap: 10px;
+    }
+
+    .about-story .story-text{
+        width: 50%;
     }
 
     .about-story img {
-        width: 100%;
+        width: 50%;
+        height: 180px;
+        object-fit: cover;
     }
 
 }
