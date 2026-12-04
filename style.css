@@ -61,15 +61,16 @@ nav a{
 .home-hero{
 
     display: flex;
-    justify-content: space-between;
+    justify-content: center;
     align-items: center;
+    text-align: center;
+    min-height: 40vh;
     padding: 40px;
-    gap: 30px;
     background-color: #F5EBDD;
 }
 
 .welcome-content{
-    width: 50%;
+    width: 100%;
     text-align: center;
 }
 
@@ -84,16 +85,6 @@ nav a{
     color: #4B3025;
 }
 
-.welcome-image{
-    width: 50%;
-}
-
-.welcome-image img{
-    width: 100%;
-    height: 500px;
-    object-fit: cover;
-    border-radius: 10px;
-}
 
 /* home page categories */
 
